@@ -1,0 +1,18 @@
+
+# ---- 由上传工具自动添加 ----
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+.claude/settings.local.json
+.workbuddy/
+.workbuddy-ai/
+*.genie
+project.private.config.json
